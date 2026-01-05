@@ -1,0 +1,9 @@
+<launch>
+  <node pkg="robotg_cleaner"
+  	type="task_manager.py"
+  	name="task_manager"
+  	output="screen">
+    <param name="mission_file"
+    	value="$(find robotg_cleaner)/config/mission.yaml"/>
+  </node>
+</launch>

@@ -1,0 +1,5 @@
+<launch>
+   <param name="use_sim_time" value="true"/>
+   <env name="TURTLEBOT3_MODEL" value="burger"/>
+   <include file="$(find turtlebot3_gazebo)/launch/turtlebot3_house.launch"/>
+</launch>

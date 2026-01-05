@@ -1,0 +1,5 @@
+<launch>
+   <include file="$(find robotg_cleaner)/launch/sim.launch"/>
+   <node pkg="slam_gmapping" type="slam_gmapping" name="slam_gmapping"/>
+   <node pkg="teleop_twist_keyboard" type="teleop_twist_keyboard.py" name="teleop" output="screen"/>
+</launch>
